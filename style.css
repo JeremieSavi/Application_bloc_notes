@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background:var(--base-transparent-90);
+}
+
+:root{
+    --brand-color:#8b90ff;
+    --base-color:#f2f4f8;
+    --surface-color:#fff;
+    --text-color:#020203;
+    --secondary-text-color:#3c404f;
+    --base-transparent-90:rgb(247,247,247,0.9);
+    --base-transparent-100:rgb(247,247,247,1);
+    --input-textarea-color:#bbd2ff58;
+}
+.dark{
+    --brand-color:#8b90ff;
+    --base-color:#1e1f26;
+    --surface-color:#2c2f38;
+    --text-color:#f0f0f0;
+    --secondary-text-color:#b0b3c0;
+    --base-transparent-90:rgb(30,31,38,0.9);
+    --base-transparent-90:rgb(30,31,38,1);
+}
+
+/* Style du header */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:20px;
+}
+.header h2{
+    font-weight: bold;
+}
+.header div{
+    padding: 5px ;
+}
+
+.header div button{ 
+    border:none;
+    border-radius: 5px;
+
+}
+.header div .add-note-btn{
+    background:var(--brand-color);
+    color:var(--base-color);
+    padding: 10px 20px;
+}
+.header div .theme-toggle-btn{
+    padding:8px 15px;
+    background:var(--surface-color);
+}
+.header div .theme-toggle-btn:hover{
+    background:var(--brand-color);
+}
+
+/* Style de la boîte de dialogue  */
+
+#noteDialog{
+    margin: auto;
+    padding:20px 40px;
+    border: none;
+    border-radius: 10px;
+    min-width:300px;
+
+}
+
+#noteDialog .dialog-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+.dialog-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dialog-header .close-btn{
+    background:white;
+    border: none;
+    font-weight: bold;
+    font-size:20px;
+}
+
+/* Style du formulaire */
+ #noteForm{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    justify-content: center;
+    
+    
+ }
+ #noteForm .form-group{
+    display: flex;
+    flex-direction: column;
+    padding:10px 0;
+ }
+#noteForm textarea,input{
+    resize: none;
+
+    width:250px; 
+}
+#noteForm label{
+    font-weight:600;
+}
+#noteForm input{
+    padding:7px 10px;
+    border-radius: 5px;
+    background:#bbd2ff58;
+}
+/* Style de l'input au focus */
+#noteForm input:focus{
+    border:1px solid var(--brand-color);
+}
+
+#noteForm textarea{
+    border-radius: 5px;
+    height: 100px;
+    background:var(--input-textarea-color);
+    border:1px solid var(--brand-color);
+    padding:7px 10px;
+
+
+}
+
+.dialog-actions{
+    display: flex;
+    justify-content:end;
+    gap: 20px;    
+}
+.dialog-actions button{
+    border: none;
+    padding:7px 10px;
+    border-radius:5px;
+
+}
+
+.dialog-actions .cancel-btn{
+    background:var(--surface-color);
+
+}
+.dialog-actions .save-btn{
+    background:var(--brand-color);
+    color: var(--base-color);
+}
